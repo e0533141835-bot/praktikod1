@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "praktikod1", "praktikod1\praktikod1.csproj", "{ADFFCFEC-CB27-4CC3-BF2B-19385B0A0EC2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADFFCFEC-CB27-4CC3-BF2B-19385B0A0EC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADFFCFEC-CB27-4CC3-BF2B-19385B0A0EC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADFFCFEC-CB27-4CC3-BF2B-19385B0A0EC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADFFCFEC-CB27-4CC3-BF2B-19385B0A0EC2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DDA3D722-8277-47E3-B08D-EF763573DAD9}
+	EndGlobalSection
+EndGlobal
